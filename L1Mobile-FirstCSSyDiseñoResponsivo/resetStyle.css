@@ -1,0 +1,225 @@
+/* ============================================
+   MODERN CSS RESET
+   Versión: 2.0
+   Autor: Basado en las mejores prácticas de
+          Josh Comeau, Andy Bell y CSS-Tricks
+   ============================================ */
+
+
+/* --- 1. Box Sizing Global --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+/* --- 2. Márgenes y Paddings por Defecto --- */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+/* --- 3. Documento Raíz y Fuente --- */
+html {
+  /* Evita ajustes de tamaño de fuente en iOS al rotar */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+
+  /* Renderizado de fuentes más nítido */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Mejora el scroll en dispositivos táctiles */
+  scroll-behavior: smooth;
+}
+
+
+/* --- 4. Body Base --- */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: system-ui, sans-serif;
+}
+
+
+/* --- 5. Imágenes y Medios --- */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+
+/* --- 6. Herencia de Fuentes en Formularios --- */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+
+/* --- 7. Listas sin Estilo (ul/ol con clase) --- */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+
+/* --- 8. Párrafos y Títulos --- */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+
+/* --- 9. Links --- */
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+
+/* --- 10. Botones --- */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+
+/* --- 11. Tablas --- */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+
+/* --- 12. Fieldset y Legend --- */
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+
+/* --- 13. Textarea --- */
+textarea {
+  resize: vertical;
+}
+
+
+/* --- 14. Quoted Text --- */
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+}
+
+
+/* --- 15. Elementos de Línea --- */
+abbr[title] {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub { bottom: -0.25em; }
+sup { top: -0.5em; }
+
+
+/* --- 16. HR --- */
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+
+
+/* --- 17. Código --- */
+pre,
+code,
+kbd,
+samp {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1em;
+}
+
+pre {
+  overflow: auto;
+}
+
+
+/* --- 18. Canvas y Contexto de Apilamiento --- */
+#root,
+#__next {
+  isolation: isolate;
+}
+
+
+/* --- 19. Accesibilidad: Foco Visible --- */
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+
+/* --- 20. Reducción de Movimiento (Accesibilidad) --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

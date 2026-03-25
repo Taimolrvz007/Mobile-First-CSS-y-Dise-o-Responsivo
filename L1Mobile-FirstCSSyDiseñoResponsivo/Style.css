@@ -1,0 +1,70 @@
+@import url('resetStyle.css');
+
+body {
+  background-color: rgb(43, 8, 88);
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;   /* ← esto faltaba */
+  align-items: center;      /* centra el contenido interno */
+  gap: 1rem;
+
+  width: 100%;
+  max-width: 360px;         /* ← limita el ancho, no ocupa toda la pantalla */
+  padding: 1.5rem;
+  border: 1px solid rgb(134, 146, 134);
+  border-radius: 1rem;
+}
+
+img {
+  width: 80px;
+  height: 80px;             /* ← necesitas height también para que sea círculo perfecto */
+  border-radius: 50%;
+  object-fit: cover;        /* ← evita que el gif se deforme */
+}
+
+button {
+  background-color: rgb(121, 8, 165);
+  color: white;             /* ← el texto del botón puede heredar o no según el reset */
+  min-height: 44px;
+  padding: 0 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.card__stats {
+  display: flex;
+  flex-direction: row;      /* los 3 stats en fila */
+  justify-content: center;  /* centrados, no al final */
+  gap: 1.5rem;
+  width: 100%;
+  
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  font-size: large;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 1.9rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    padding: 2.0rem;
+    max-width:450px;
+  }
+}
